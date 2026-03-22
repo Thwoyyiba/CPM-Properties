@@ -1,0 +1,201 @@
+employee_id,employee_name,company,nationality,region,department,post,education,gender,recruitment_channel,no_of_trainings,age,previous_year_rating,length_of_service,avg_training_score,awards_won,KPIs_met,feedback_score_live,engagement_score,absenteeism_rate,real_time_productivity_index,salary_band,attrition_risk_score,is_promoted
+E0001,Priya Ali,CPM Properties,Pakistani,Dubai,Finance,Analyst,Bachelors,Female,Referral,6,42,4,7,87,1,98,3.5,90.5,0.78,87.62,Low,0.54,0
+E0002,Nivedita Varghese,CPM Properties,British,Ras Al Khaimah,Marketing,Sales Associate,Higher Secondary,Female,Company Website,3,35,1,5,69,1,75,2.7,99.6,10.82,80.69,High,0.92,1
+E0003,John George,CPM Properties,Emirati,"Kochi, Kerala",Marketing,Support Staff,Higher Secondary,Male,Company Website,3,29,1,7,86,0,66,4.4,73.8,1.48,79.82,Low,0.88,0
+E0004,Mohammed El-Sayed,CPM Properties,British,Ras Al Khaimah,Marketing,Strategic Advisor,PhD,Male,Company Website,5,28,5,16,93,1,73,4,60.2,4.57,63.59,High,0.96,1
+E0005,Ravi Mathew,CPM Properties,Pakistani,Dubai,Finance,Manager,Bachelors,Male,Agency,2,36,4,15,96,0,65,4.1,64.9,4.78,86.86,Low,0.93,0
+E0006,Mary Mathew,CPM Properties,British,Cairo,HR,Supervisor,Diploma,Female,Referral,3,51,2,15,85,1,50,2.5,70.5,8.44,74.4,High,0.73,1
+E0007,Fatima Mathew,CPM Properties,Indian (Kerala),Manila,Sales,Consultant,Masters,Female,Referral,2,40,1,9,60,0,68,5,84,8,92.82,Medium,0.74,0
+E0008,Omar Ali,CPM Properties,Egyptian,Abu Dhabi,IT,Specialist,Masters,Female,LinkedIn,5,32,3,14,46,0,56,2.8,66.4,8.33,69.65,Medium,0.87,1
+E0009,John Singh,CPM Properties,Filipino,Cairo,Operations,Junior Executive,Higher Secondary,Female,Referral,3,32,5,18,86,0,64,3,57,2.84,90.89,High,0.52,0
+E0010,Fatima Das,CPM Properties,Pakistani,Dubai,HR,Research Lead,PhD,Female,Referral,1,34,3,9,44,0,95,3.8,71.2,4.46,88.84,Low,0.84,0
+E0011,Ali Hassan,CPM Properties,Egyptian,Cairo,Finance,Director,PhD,Female,LinkedIn,5,36,5,17,57,0,92,2.9,53.3,1.49,67.79,High,0.25,0
+E0012,Ahmed Iqbal,CPM Properties,Pakistani,Abu Dhabi,IT,Research Lead,PhD,Female,LinkedIn,5,29,1,3,90,0,69,4.6,53.2,8.31,61.6,High,0.05,1
+E0013,Rahul Nair,CPM Properties,Egyptian,"Kochi, Kerala",Marketing,Consultant,Masters,Male,Agency,2,31,1,3,82,1,97,3.2,41.1,11.97,75.12,High,0.74,0
+E0014,Ali Thomas,CPM Properties,Egyptian,"Trivandrum, Kerala",HR,Director,PhD,Female,LinkedIn,2,43,3,13,40,0,55,5,41,5.76,91.37,Low,0.86,0
+E0015,Mary El-Sayed,CPM Properties,British,Cairo,HR,Senior Manager,Masters,Male,LinkedIn,4,49,5,12,82,1,80,2.7,52.1,14.75,92.62,Medium,0.27,0
+E0016,Ahmed Das,CPM Properties,Indian (Kerala),"Trivandrum, Kerala",IT,Executive,Bachelors,Male,Company Website,6,44,2,2,95,1,61,2.6,57.6,3.76,64.42,High,0.9,0
+E0017,Fatima Fernandes,CPM Properties,Egyptian,Abu Dhabi,R&D,Supervisor,Diploma,Female,Referral,4,47,4,3,92,1,93,4.4,92.8,14.83,84.95,Medium,0.11,0
+E0018,Rahul Fernandes,CPM Properties,Indian (Kerala),Abu Dhabi,IT,Research Lead,PhD,Male,Company Website,6,33,1,12,61,0,55,3.5,99.9,11.09,73.41,Low,0.59,0
+E0019,Aisha Iqbal,CPM Properties,British,Manila,Finance,Manager,Bachelors,Male,Agency,4,48,5,3,83,1,80,3.6,75.3,2.16,71.21,High,0.82,0
+E0020,Aisha Thomas,CPM Properties,Filipino,Cairo,R&D,Manager,Bachelors,Female,Agency,4,40,1,18,93,0,61,3.5,78.1,14.16,99.15,High,0.1,0
+E0021,Priya Thomas,CPM Properties,British,Sharjah,Operations,Coordinator,Diploma,Female,Company Website,4,32,2,10,66,1,61,2.5,50.9,11.91,90.05,Medium,0.97,0
+E0022,Sneha Fernandes,CPM Properties,Indian (Kerala),"Trivandrum, Kerala",R&D,Sales Associate,Higher Secondary,Male,Company Website,6,46,2,20,75,0,78,4.5,55.1,5.38,93.76,Medium,0.99,0
+E0023,Ali Das,CPM Properties,Filipino,Dubai,R&D,Technician,Diploma,Male,Agency,6,55,1,3,55,0,86,3.3,55.7,12.31,73.47,High,0.14,0
+E0024,Sneha Mathew,CPM Properties,Filipino,Sharjah,Operations,Strategic Advisor,PhD,Male,LinkedIn,5,29,3,14,58,0,92,3.8,40.4,2.04,91.3,Low,0.1,0
+E0025,Nivedita Thomas,CPM Properties,Filipino,Abu Dhabi,R&D,Manager,Bachelors,Male,Referral,3,39,4,15,93,1,87,4.2,61.9,10.87,77.15,Low,0.14,0
+E0026,Manoj Varghese,CPM Properties,Filipino,"Trivandrum, Kerala",Sales,Supervisor,Diploma,Male,Company Website,1,24,3,1,74,1,56,4.4,62.2,0.63,98.97,Low,0.04,0
+E0027,Priya Fernandes,CPM Properties,Indian (Kerala),"Kochi, Kerala",Finance,Senior Manager,Masters,Female,Referral,5,45,5,15,97,1,85,2.9,43.8,2.86,95.98,Low,0.96,1
+E0028,Fatima Mathew,CPM Properties,Emirati,"Kochi, Kerala",R&D,Junior Executive,Higher Secondary,Female,LinkedIn,3,36,5,2,80,1,96,3.3,74.6,4.05,80.3,Low,0.22,0
+E0029,Priya Abraham,CPM Properties,Emirati,Ras Al Khaimah,Finance,Junior Executive,Higher Secondary,Female,Company Website,3,57,2,6,62,0,70,4.8,79.8,5.28,70.64,Low,0.81,0
+E0030,Mary George,CPM Properties,British,"Kochi, Kerala",Operations,Executive,Bachelors,Male,Agency,1,38,1,6,75,1,77,4.9,78.4,5.83,98.85,High,0.96,0
+E0031,Ali George,CPM Properties,Egyptian,"Trivandrum, Kerala",Marketing,Supervisor,Diploma,Female,LinkedIn,1,51,2,13,93,1,85,4.9,71.7,13.44,95.82,Medium,0.47,0
+E0032,Mary Ali,CPM Properties,Pakistani,Ras Al Khaimah,Finance,Executive,Bachelors,Male,Company Website,1,47,1,17,98,0,60,3.2,54.4,4.6,61.85,Medium,0.27,0
+E0033,Mohammed Iqbal,CPM Properties,British,"Trivandrum, Kerala",IT,Research Lead,PhD,Male,Referral,4,55,1,7,94,1,100,3.2,93.5,1.99,95.17,Medium,0.5,0
+E0034,Aisha George,CPM Properties,Indian (Kerala),Sharjah,IT,Manager,Bachelors,Male,LinkedIn,3,58,2,11,70,0,80,3.3,42.5,10.35,68.35,Low,0.52,0
+E0035,Ali Abraham,CPM Properties,British,Abu Dhabi,Operations,Analyst,Bachelors,Female,LinkedIn,5,26,2,5,47,1,64,3,49,0.85,94.91,High,0.48,1
+E0036,Ali Ali,CPM Properties,Indian (Kerala),Manila,Marketing,Technician,Diploma,Male,Referral,3,51,5,3,56,0,64,3.8,89.3,12,63.29,High,0.33,0
+E0037,Manoj Fernandes,CPM Properties,Filipino,"Trivandrum, Kerala",Marketing,Analyst,Bachelors,Female,Referral,1,33,5,10,58,0,64,4.3,49.2,12.73,64.27,High,0.7,0
+E0038,Ravi Perera,CPM Properties,Egyptian,Ras Al Khaimah,Marketing,Supervisor,Diploma,Male,Agency,3,36,1,20,51,0,68,4.4,82.7,2.17,99.59,Low,0.25,0
+E0039,Mohammed Singh,CPM Properties,Indian (Kerala),Cairo,HR,Support Staff,Higher Secondary,Female,Agency,3,50,3,15,53,0,69,2.9,50.3,7.24,64.66,Medium,0.33,0
+E0040,John Nair,CPM Properties,Indian (Kerala),Ras Al Khaimah,Marketing,Supervisor,Diploma,Male,Agency,2,35,5,16,77,1,100,3.9,73,7.21,93.73,High,0.25,0
+E0041,Ahmed Mathew,CPM Properties,Emirati,Abu Dhabi,Marketing,Supervisor,Diploma,Male,LinkedIn,2,48,2,7,65,1,66,4.1,80.3,14.22,99.71,High,0.27,0
+E0042,Fatima El-Sayed,CPM Properties,Filipino,Ras Al Khaimah,Operations,Research Lead,PhD,Male,Company Website,6,37,3,14,50,0,92,4.5,40,9.19,72.4,High,0.94,1
+E0043,Omar Ali,CPM Properties,Emirati,Ras Al Khaimah,IT,Strategic Advisor,PhD,Male,LinkedIn,5,46,3,12,87,0,55,2.9,67.9,4.32,86.21,Low,0.05,0
+E0044,Nivedita Perera,CPM Properties,Pakistani,Ras Al Khaimah,Operations,Research Lead,PhD,Male,LinkedIn,4,56,3,10,76,1,92,2.9,64.4,2.08,94.62,Low,0.67,0
+E0045,Fatima Hassan,CPM Properties,Filipino,Sharjah,Marketing,Coordinator,Diploma,Female,Referral,2,45,4,11,72,1,52,3,73.7,8.93,76.86,Low,0.24,0
+E0046,Manoj Khan,CPM Properties,Emirati,Ras Al Khaimah,Marketing,Director,PhD,Male,LinkedIn,4,29,2,5,64,0,87,4.9,59.3,12.01,95.74,High,0.22,0
+E0047,Ahmed Singh,CPM Properties,Pakistani,Abu Dhabi,IT,Analyst,Bachelors,Female,Referral,5,47,1,4,78,0,78,4.2,92.8,0.84,96.44,Medium,0.55,0
+E0048,Manoj Thomas,CPM Properties,Indian (Kerala),Ras Al Khaimah,Finance,Senior Manager,Masters,Female,Company Website,3,39,4,18,67,0,81,4.1,94,2.99,91.27,Medium,0.53,0
+E0049,Priya Iqbal,CPM Properties,Filipino,"Kochi, Kerala",R&D,Junior Executive,Higher Secondary,Male,LinkedIn,5,52,3,1,48,1,63,4.1,73.8,12.81,88.11,Medium,0.95,0
+E0050,Omar George,CPM Properties,Filipino,"Kochi, Kerala",Finance,Executive,Bachelors,Female,Referral,5,43,5,18,43,1,76,4.6,73.7,12.02,84.36,Medium,0.99,0
+E0051,John Khan,CPM Properties,Emirati,Ras Al Khaimah,Operations,Supervisor,Diploma,Female,Company Website,6,41,5,14,41,0,89,3.3,92,11.99,70.41,Medium,0.16,0
+E0052,Sara Mathew,CPM Properties,Indian (Kerala),Abu Dhabi,IT,Strategic Advisor,PhD,Female,Referral,1,31,1,14,67,1,85,4.2,56.7,7.19,63.96,Medium,0.01,0
+E0053,Omar Mathew,CPM Properties,Filipino,Ras Al Khaimah,IT,Senior Manager,Masters,Male,LinkedIn,4,47,4,3,70,0,76,3,84.9,10.33,69.28,Medium,0.01,0
+E0054,Ahmed Singh,CPM Properties,Pakistani,Abu Dhabi,IT,Junior Executive,Higher Secondary,Female,LinkedIn,5,30,2,14,70,1,83,4,57.5,6.21,93.72,Medium,0.27,0
+E0055,Manoj Das,CPM Properties,Filipino,Cairo,Sales,Consultant,Masters,Female,Company Website,4,54,4,15,41,0,50,3.2,74.1,4.6,82.99,High,0.87,0
+E0056,Manoj Khan,CPM Properties,Egyptian,"Trivandrum, Kerala",HR,Executive,Bachelors,Female,Referral,5,35,4,5,67,1,77,3.8,42.5,5.24,61.2,Low,0.41,0
+E0057,Manoj Fernandes,CPM Properties,Indian (Kerala),"Trivandrum, Kerala",Marketing,Coordinator,Diploma,Female,Referral,5,28,3,9,79,1,59,4.4,93.2,13.28,70.01,High,0.06,0
+E0058,Ali Thomas,CPM Properties,Indian (Kerala),Sharjah,Marketing,Support Staff,Higher Secondary,Male,Referral,6,28,1,9,60,1,60,3.9,64.3,5.4,62.81,High,0.62,0
+E0059,Mohammed El-Sayed,CPM Properties,Emirati,Ras Al Khaimah,Marketing,Support Staff,Higher Secondary,Female,Agency,5,39,5,14,85,0,93,3.1,60.6,11.62,86.49,Medium,0.15,0
+E0060,Priya Varghese,CPM Properties,Egyptian,"Trivandrum, Kerala",Marketing,Support Staff,Higher Secondary,Female,Referral,2,45,1,9,41,0,83,4.2,92.5,10.12,86.92,Low,0.39,0
+E0061,Sneha Nair,CPM Properties,Emirati,"Trivandrum, Kerala",Sales,Director,PhD,Female,Agency,2,24,2,11,94,1,86,4.6,47.1,8.74,81.88,Low,0.3,0
+E0062,Priya Abraham,CPM Properties,British,Abu Dhabi,IT,Support Staff,Higher Secondary,Male,Referral,5,42,4,13,93,0,80,4.8,67.6,13.8,67.02,High,0.5,0
+E0063,Ahmed Perera,CPM Properties,Emirati,Cairo,Operations,Junior Executive,Higher Secondary,Male,Referral,6,31,1,17,67,1,72,3.3,91.3,4.84,79.81,Low,0.89,0
+E0064,Omar Khan,CPM Properties,Indian (Kerala),Sharjah,Finance,Junior Executive,Higher Secondary,Male,Referral,2,36,3,6,93,0,77,4.2,87.5,12.23,69.91,High,0.89,1
+E0065,Manoj Nair,CPM Properties,Filipino,Cairo,Finance,Strategic Advisor,PhD,Female,Agency,3,26,3,1,64,0,62,4,65.7,11.37,91.35,Low,0.64,1
+E0066,Sara Fernandes,CPM Properties,Emirati,Abu Dhabi,Sales,Sales Associate,Higher Secondary,Male,Referral,5,36,4,19,54,1,64,4.5,45.7,7.57,61.87,High,0.1,1
+E0067,John George,CPM Properties,Pakistani,Cairo,IT,Supervisor,Diploma,Male,Company Website,5,37,5,9,72,0,90,2.5,72.9,4.99,73.3,High,0.37,1
+E0068,Mohammed Varghese,CPM Properties,Indian (Kerala),Manila,Operations,Technician,Diploma,Female,Referral,1,40,5,19,89,1,96,3.7,98.4,5.55,81,High,0.4,0
+E0069,Rahul Abraham,CPM Properties,Filipino,Abu Dhabi,Finance,Specialist,Masters,Male,Agency,5,43,3,3,57,0,98,3.3,55.7,3.92,68.58,High,0.29,0
+E0070,Ali Thomas,CPM Properties,Pakistani,"Kochi, Kerala",Finance,Strategic Advisor,PhD,Female,Company Website,5,28,5,13,55,0,73,4.6,94.1,6.93,90.45,High,0.07,1
+E0071,Sara Fernandes,CPM Properties,Indian (Kerala),Abu Dhabi,Operations,Sales Associate,Higher Secondary,Female,Referral,4,31,3,9,64,1,85,3.4,93.2,14.45,70.21,Medium,0.76,1
+E0072,Omar Singh,CPM Properties,Filipino,Abu Dhabi,R&D,Analyst,Bachelors,Female,Company Website,1,35,3,16,55,1,73,4.2,99.1,1.19,86.5,Medium,0.96,1
+E0073,Priya Ali,CPM Properties,British,Manila,Finance,Manager,Bachelors,Female,Referral,1,26,1,9,71,1,59,4,42.9,7.65,87.4,High,0.19,0
+E0074,Nivedita Mathew,CPM Properties,Egyptian,Dubai,IT,Senior Manager,Masters,Male,Company Website,4,32,3,12,60,1,75,4.5,89.5,13.12,70.01,High,0.24,0
+E0075,Fatima El-Sayed,CPM Properties,Egyptian,Manila,Operations,Technician,Diploma,Male,LinkedIn,3,39,1,9,60,0,84,3.6,77.7,9.46,99.45,Low,0.07,0
+E0076,John Varghese,CPM Properties,British,Sharjah,R&D,Research Lead,PhD,Male,Referral,4,40,4,8,95,1,54,4.2,40.9,9.58,71.64,Low,0.68,1
+E0077,Priya George,CPM Properties,Pakistani,Dubai,IT,Support Staff,Higher Secondary,Male,Agency,4,24,2,1,41,0,94,3.5,72.4,13,80.95,High,0.11,0
+E0078,Ali Mathew,CPM Properties,Indian (Kerala),"Trivandrum, Kerala",Operations,Support Staff,Higher Secondary,Female,LinkedIn,5,51,4,2,86,1,98,4.6,63.1,0.44,63.17,Medium,0.94,1
+E0079,Manoj Thomas,CPM Properties,British,Ras Al Khaimah,Sales,Specialist,Masters,Female,Referral,3,25,2,2,94,0,77,4.1,51.3,10.12,74.73,Low,0.57,0
+E0080,Ravi Khan,CPM Properties,Indian (Kerala),Ras Al Khaimah,Operations,Manager,Bachelors,Female,LinkedIn,6,44,2,2,93,0,80,2.9,83.2,13.26,95.33,Low,0.2,0
+E0081,Priya Das,CPM Properties,Emirati,Abu Dhabi,Marketing,Support Staff,Higher Secondary,Female,Referral,4,50,1,13,72,0,100,4.4,81.6,2.62,93.42,Low,0.87,0
+E0082,Fatima Iqbal,CPM Properties,Indian (Kerala),Ras Al Khaimah,Finance,Technician,Diploma,Male,Company Website,4,56,5,12,69,0,56,2.7,91.7,5.33,92.18,Low,0.63,0
+E0083,Priya Ali,CPM Properties,Egyptian,"Kochi, Kerala",Marketing,Supervisor,Diploma,Male,LinkedIn,1,56,4,2,80,0,75,4.8,52.4,12.69,68.97,High,0.62,0
+E0084,Manoj Nair,CPM Properties,Indian (Kerala),Ras Al Khaimah,R&D,Manager,Bachelors,Female,Agency,1,54,1,10,91,1,90,3.1,98.5,15,83.66,High,0.92,0
+E0085,Ali Khan,CPM Properties,Egyptian,Cairo,Sales,Technician,Diploma,Female,Referral,2,29,2,18,50,0,53,4.1,72.9,14.06,90.25,Low,0.52,1
+E0086,Fatima El-Sayed,CPM Properties,British,"Kochi, Kerala",Marketing,Specialist,Masters,Male,Company Website,5,57,4,1,92,0,99,4.3,71.9,10.62,97.2,Low,0.07,0
+E0087,Rahul Iqbal,CPM Properties,Emirati,Dubai,Operations,Sales Associate,Higher Secondary,Female,Agency,4,56,1,3,92,0,76,3.6,79.3,1.83,61.93,High,0.93,0
+E0088,Mohammed Fernandes,CPM Properties,British,"Kochi, Kerala",IT,Manager,Bachelors,Male,LinkedIn,1,30,1,12,79,0,91,4,59.6,8.75,81.11,High,0.65,0
+E0089,Sara Das,CPM Properties,British,"Trivandrum, Kerala",Operations,Consultant,Masters,Female,Referral,1,26,4,4,99,1,96,2.9,46.4,2.33,72.04,High,0.19,0
+E0090,Manoj Hassan,CPM Properties,Indian (Kerala),Abu Dhabi,Marketing,Coordinator,Diploma,Male,Referral,2,48,1,8,67,0,90,3.5,60,14.63,77.86,Medium,0.67,0
+E0091,Aisha Ali,CPM Properties,Pakistani,Dubai,R&D,Executive,Bachelors,Male,Agency,4,56,5,15,78,0,99,3.2,81,1.16,81.01,Low,0.7,0
+E0092,Sneha Abraham,CPM Properties,Filipino,Manila,Finance,Sales Associate,Higher Secondary,Male,Agency,3,30,4,19,60,1,91,4.2,64.9,11.01,93.57,High,0.62,0
+E0093,Omar Khan,CPM Properties,Emirati,"Trivandrum, Kerala",Sales,Analyst,Bachelors,Male,LinkedIn,5,36,1,2,45,1,80,4.1,45.1,4.04,69.74,Medium,0.94,0
+E0094,Ali Das,CPM Properties,British,Ras Al Khaimah,Sales,Junior Executive,Higher Secondary,Male,Referral,4,25,3,14,72,1,61,4.6,74.5,2.07,96.15,Medium,0.97,0
+E0095,Ali El-Sayed,CPM Properties,British,Dubai,HR,Strategic Advisor,PhD,Male,Company Website,3,36,1,16,53,0,86,4.5,60.4,11.21,78.45,Medium,0.83,0
+E0096,Ali Mathew,CPM Properties,Pakistani,Dubai,HR,Support Staff,Higher Secondary,Female,Company Website,2,49,5,2,75,0,96,4.4,53.2,5.53,80.22,Medium,0.51,1
+E0097,Aisha Iqbal,CPM Properties,Egyptian,Ras Al Khaimah,Marketing,Coordinator,Diploma,Male,Referral,2,45,3,15,41,1,89,2.7,64.4,0.68,62.09,Medium,0.39,0
+E0098,Sara El-Sayed,CPM Properties,Emirati,Abu Dhabi,Finance,Research Lead,PhD,Female,Company Website,3,43,3,20,40,1,90,3.9,52.2,8.65,94.09,Medium,0.25,0
+E0099,Priya Singh,CPM Properties,Emirati,Dubai,Finance,Sales Associate,Higher Secondary,Female,Company Website,2,38,2,4,53,0,93,4.2,48,14.34,93.75,Medium,0.37,1
+E0100,Nivedita Ali,CPM Properties,Pakistani,Cairo,Finance,Manager,Bachelors,Female,LinkedIn,5,26,2,20,68,0,99,3,52.5,12.76,97.52,High,0.28,0
+E0101,Ahmed Mathew,CPM Properties,British,Manila,IT,Senior Manager,Masters,Female,Referral,3,51,1,11,47,0,73,4.6,44.2,4.03,61.79,Medium,0.55,0
+E0102,Ahmed Varghese,CPM Properties,Filipino,Ras Al Khaimah,HR,Sales Associate,Higher Secondary,Female,LinkedIn,6,35,5,17,85,1,97,2.8,57.6,13.48,81.94,High,0.15,0
+E0103,Priya Iqbal,CPM Properties,British,"Trivandrum, Kerala",Operations,Strategic Advisor,PhD,Male,Company Website,6,32,1,6,46,1,83,3.1,82.3,2.53,96.27,High,0.7,0
+E0104,Sneha Hassan,CPM Properties,Egyptian,Manila,Operations,Junior Executive,Higher Secondary,Male,LinkedIn,4,39,1,10,55,1,96,3.2,98,0.02,71.1,Low,0.03,0
+E0105,Priya Varghese,CPM Properties,Egyptian,"Trivandrum, Kerala",Operations,Consultant,Masters,Female,Referral,4,38,5,8,48,1,67,3.7,78.6,12.17,84.36,Low,0.11,0
+E0106,Mohammed Ali,CPM Properties,Emirati,Ras Al Khaimah,IT,Director,PhD,Male,Agency,3,36,5,8,89,0,85,4.7,51.8,2.33,68.84,Medium,0.55,0
+E0107,Ahmed Iqbal,CPM Properties,Egyptian,Ras Al Khaimah,R&D,Support Staff,Higher Secondary,Male,Agency,4,33,5,20,67,1,75,3.6,90.2,11.94,92.15,Low,0.89,0
+E0108,Sara Perera,CPM Properties,Egyptian,Abu Dhabi,R&D,Sales Associate,Higher Secondary,Male,LinkedIn,5,43,1,8,54,1,78,3.1,99,1.4,73.23,Low,0.94,1
+E0109,Sneha Abraham,CPM Properties,Pakistani,Abu Dhabi,HR,Junior Executive,Higher Secondary,Female,Company Website,4,52,2,7,82,1,71,4.7,78.5,10,93,High,0.69,1
+E0110,Priya Abraham,CPM Properties,Indian (Kerala),"Trivandrum, Kerala",Finance,Manager,Bachelors,Male,Agency,5,57,5,13,98,0,90,3.1,93.1,0.81,78.59,High,0.47,1
+E0111,Nivedita George,CPM Properties,Pakistani,Sharjah,Marketing,Junior Executive,Higher Secondary,Male,LinkedIn,3,28,4,5,48,0,64,2.6,61.5,9.28,83.67,Medium,0.35,0
+E0112,Fatima Thomas,CPM Properties,Egyptian,Cairo,Operations,Consultant,Masters,Female,LinkedIn,3,58,2,10,67,0,64,3,50,3.44,80.3,Low,0.24,1
+E0113,Omar Singh,CPM Properties,Filipino,Ras Al Khaimah,Finance,Junior Executive,Higher Secondary,Female,Agency,2,58,2,15,53,1,87,4.4,45.1,6.91,99.96,High,0.53,0
+E0114,Ali Hassan,CPM Properties,Indian (Kerala),Ras Al Khaimah,Finance,Director,PhD,Female,Agency,6,45,3,10,76,1,93,2.7,94.9,4.62,75.29,High,0.88,0
+E0115,Rahul Khan,CPM Properties,Egyptian,Manila,Operations,Coordinator,Diploma,Male,Agency,1,42,2,19,47,0,72,2.5,77.9,0.17,75.82,Low,0.89,0
+E0116,Rahul George,CPM Properties,Indian (Kerala),Abu Dhabi,Operations,Director,PhD,Female,LinkedIn,2,55,2,20,52,1,61,3.6,47.4,5.31,91.38,Low,0.41,0
+E0117,John Thomas,CPM Properties,Indian (Kerala),Sharjah,IT,Analyst,Bachelors,Female,LinkedIn,2,26,1,19,93,0,89,4.6,95.4,13.8,63.43,High,0.2,1
+E0118,Ali Thomas,CPM Properties,British,Dubai,Operations,Director,PhD,Male,LinkedIn,5,44,1,4,72,0,70,3.9,62,4.66,84.08,Medium,0.36,0
+E0119,Manoj Nair,CPM Properties,Pakistani,"Trivandrum, Kerala",Finance,Coordinator,Diploma,Male,Referral,4,25,5,10,68,1,83,3.9,65.1,3.82,61.35,Low,0.57,0
+E0120,Priya El-Sayed,CPM Properties,Indian (Kerala),Sharjah,Sales,Support Staff,Higher Secondary,Female,Agency,4,44,1,4,43,0,96,3,76.7,8.38,88.49,Medium,0.38,0
+E0121,Aisha Nair,CPM Properties,Egyptian,Cairo,IT,Manager,Bachelors,Female,Agency,3,49,1,17,61,0,63,3.3,50.8,12.22,92.52,Low,0.56,0
+E0122,Rahul Singh,CPM Properties,Emirati,Sharjah,HR,Senior Manager,Masters,Female,LinkedIn,2,42,1,2,68,0,99,3,90.8,6.41,97.41,Low,0.3,0
+E0123,Sneha Ali,CPM Properties,British,"Trivandrum, Kerala",Operations,Junior Executive,Higher Secondary,Female,Company Website,2,55,5,16,69,0,99,4.3,47.7,8.36,78.54,High,0.72,1
+E0124,Mohammed Abraham,CPM Properties,Indian (Kerala),"Kochi, Kerala",Finance,Strategic Advisor,PhD,Female,Company Website,1,51,1,15,100,1,86,3.4,98.5,8.76,67.02,High,0.53,0
+E0125,Nivedita El-Sayed,CPM Properties,British,Sharjah,Operations,Sales Associate,Higher Secondary,Female,Agency,3,56,1,10,44,1,76,2.9,89.5,6.92,79.72,Medium,0.99,0
+E0126,Fatima Nair,CPM Properties,Indian (Kerala),Manila,Operations,Support Staff,Higher Secondary,Female,LinkedIn,2,57,3,8,57,1,62,4.5,62.1,12.96,69.37,High,0.6,1
+E0127,Mohammed Singh,CPM Properties,Egyptian,Manila,IT,Junior Executive,Higher Secondary,Male,Agency,3,56,1,12,46,0,84,2.8,79.7,4.63,75.11,High,0.03,0
+E0128,Manoj George,CPM Properties,Indian (Kerala),Dubai,IT,Technician,Diploma,Female,Agency,5,31,3,5,84,1,93,3.8,54.5,1.76,79.22,High,0.81,0
+E0129,John Perera,CPM Properties,British,"Kochi, Kerala",Finance,Director,PhD,Female,Referral,1,57,2,5,74,0,87,3.4,48.9,7.56,64.62,High,0.34,0
+E0130,Ahmed Varghese,CPM Properties,Filipino,Cairo,Operations,Coordinator,Diploma,Female,Company Website,2,47,5,6,65,1,88,4.1,60.4,3.65,83.14,Low,0.03,0
+E0131,Ravi Fernandes,CPM Properties,Pakistani,Cairo,IT,Senior Manager,Masters,Male,LinkedIn,1,28,4,20,98,0,64,4.8,85.4,6.32,63.36,Low,0.92,0
+E0132,Mary Khan,CPM Properties,Pakistani,Manila,Sales,Supervisor,Diploma,Female,Referral,4,42,2,19,42,1,53,3.6,63.9,4.92,67.82,Medium,0.49,0
+E0133,Mohammed Iqbal,CPM Properties,Egyptian,Abu Dhabi,Marketing,Strategic Advisor,PhD,Male,LinkedIn,5,39,4,7,52,1,79,3.9,57.4,8.16,91.95,Low,0.47,0
+E0134,Sara Perera,CPM Properties,Filipino,Ras Al Khaimah,IT,Support Staff,Higher Secondary,Male,LinkedIn,2,38,1,19,94,1,97,4.4,84.2,0.08,65.59,High,0.63,1
+E0135,Priya Iqbal,CPM Properties,Emirati,Ras Al Khaimah,Operations,Research Lead,PhD,Male,Company Website,1,24,3,12,60,1,93,3.2,55.6,1.61,88.34,Low,0.52,0
+E0136,Priya Iqbal,CPM Properties,British,"Kochi, Kerala",R&D,Senior Manager,Masters,Female,LinkedIn,6,45,5,18,58,1,72,3.2,50.6,1.49,68.1,Low,0.81,0
+E0137,Sneha El-Sayed,CPM Properties,Pakistani,Sharjah,Marketing,Director,PhD,Female,LinkedIn,5,25,2,18,56,0,74,3.9,77.7,14.74,64.24,Medium,0.43,1
+E0138,Nivedita Fernandes,CPM Properties,Pakistani,Ras Al Khaimah,Sales,Specialist,Masters,Female,Company Website,3,36,5,3,78,0,72,3.9,62.1,3.57,97.27,Medium,0.19,0
+E0139,Ahmed Singh,CPM Properties,Pakistani,Cairo,Operations,Research Lead,PhD,Male,Company Website,6,54,4,17,94,1,77,4.7,63.4,10.93,93.16,Medium,0.87,0
+E0140,Ravi Iqbal,CPM Properties,Egyptian,Cairo,IT,Manager,Bachelors,Male,Referral,6,58,5,16,46,0,59,2.8,52.7,6.79,90.72,Medium,0.83,1
+E0141,Ali Hassan,CPM Properties,Egyptian,Ras Al Khaimah,HR,Senior Manager,Masters,Male,LinkedIn,1,29,1,20,72,0,71,4.1,48,0.02,64.63,Low,0.43,0
+E0142,Aisha Abraham,CPM Properties,Emirati,Manila,Marketing,Manager,Bachelors,Male,Agency,4,52,1,8,51,0,52,4.3,59.1,4.31,66.08,High,0.67,1
+E0143,Mohammed Singh,CPM Properties,Emirati,Dubai,Finance,Junior Executive,Higher Secondary,Male,Referral,3,33,4,11,62,0,92,3.3,82,14.87,92.34,Low,0.48,0
+E0144,Omar Perera,CPM Properties,Egyptian,Dubai,Marketing,Supervisor,Diploma,Male,Agency,3,49,4,16,84,0,74,4.3,52.8,4.05,79.08,Low,0.24,1
+E0145,Manoj El-Sayed,CPM Properties,Egyptian,Abu Dhabi,IT,Executive,Bachelors,Female,Agency,2,49,4,2,100,1,92,4.3,93.1,10.97,74.78,High,0.71,0
+E0146,Sneha Perera,CPM Properties,British,Abu Dhabi,Sales,Analyst,Bachelors,Female,Agency,5,40,3,10,70,0,98,4.1,94,12.48,97.62,Low,0.54,0
+E0147,Priya George,CPM Properties,Pakistani,Abu Dhabi,IT,Coordinator,Diploma,Male,LinkedIn,2,56,2,17,41,0,50,3.9,52.8,13.01,72.39,Medium,0.2,0
+E0148,Mohammed Singh,CPM Properties,British,Dubai,Marketing,Sales Associate,Higher Secondary,Male,Agency,4,49,4,11,77,0,70,3.5,70,13.76,91.69,High,0.45,1
+E0149,Omar Fernandes,CPM Properties,British,Abu Dhabi,IT,Director,PhD,Female,Agency,3,56,3,15,78,1,64,3.5,42.7,13.96,88.1,Low,0.17,1
+E0150,Mary Das,CPM Properties,British,Abu Dhabi,Marketing,Sales Associate,Higher Secondary,Female,Agency,3,50,4,11,68,0,70,3.2,47.4,9.19,97.56,Low,0.62,0
+E0151,Nivedita Fernandes,CPM Properties,Filipino,"Kochi, Kerala",R&D,Senior Manager,Masters,Female,Company Website,2,55,4,5,76,0,77,4.2,94,3.54,97.7,Medium,0.73,0
+E0152,Ali Iqbal,CPM Properties,Emirati,Sharjah,Operations,Consultant,Masters,Female,Referral,4,43,1,16,54,0,69,4.3,54.3,5.28,65.28,Medium,0.45,0
+E0153,Ravi Perera,CPM Properties,Emirati,"Trivandrum, Kerala",R&D,Specialist,Masters,Female,Agency,2,24,1,16,55,0,79,2.6,73.3,13.79,82,High,0.25,0
+E0154,Aisha Khan,CPM Properties,Indian (Kerala),"Trivandrum, Kerala",Finance,Director,PhD,Male,Company Website,3,38,1,7,40,1,82,4.4,56.1,10.47,94.76,High,0.27,0
+E0155,John Varghese,CPM Properties,British,Ras Al Khaimah,HR,Executive,Bachelors,Female,Company Website,6,25,1,7,99,1,79,3.6,81.7,4.89,76,Low,0.37,0
+E0156,Ali Singh,CPM Properties,Indian (Kerala),Abu Dhabi,Operations,Specialist,Masters,Male,Company Website,6,56,1,8,98,0,75,4.7,79.9,0.57,60.49,Low,0.18,0
+E0157,Priya George,CPM Properties,Emirati,"Kochi, Kerala",Finance,Supervisor,Diploma,Female,Agency,3,32,1,4,74,1,96,3.5,47.4,9.2,64.25,Low,0.83,0
+E0158,Ali Mathew,CPM Properties,Filipino,Dubai,R&D,Manager,Bachelors,Male,Agency,1,42,3,3,91,1,100,5,52,10.24,78.38,Low,0.77,1
+E0159,Priya Thomas,CPM Properties,Filipino,Abu Dhabi,Sales,Executive,Bachelors,Female,Company Website,1,32,2,20,81,0,83,3.7,85.5,14.87,75.73,High,0.78,0
+E0160,Omar Mathew,CPM Properties,Emirati,Manila,Operations,Research Lead,PhD,Female,Company Website,6,40,4,2,73,0,72,3.4,78.6,0.36,75.95,Medium,0.53,0
+E0161,Manoj Perera,CPM Properties,Emirati,Manila,Finance,Support Staff,Higher Secondary,Male,Referral,6,53,1,6,98,1,59,4.6,47.1,3.47,84.67,Low,0.79,0
+E0162,Ravi Fernandes,CPM Properties,Emirati,Ras Al Khaimah,HR,Supervisor,Diploma,Male,Referral,5,51,4,10,78,0,68,4.6,77,4.78,62.26,Medium,0.58,0
+E0163,Omar Varghese,CPM Properties,Emirati,Cairo,R&D,Senior Manager,Masters,Male,Company Website,1,58,3,12,95,0,63,4.6,90.9,7.12,78.13,High,0.38,0
+E0164,Fatima El-Sayed,CPM Properties,Emirati,Sharjah,Sales,Manager,Bachelors,Male,Referral,5,35,5,17,85,1,51,3.4,78.6,7.91,86.17,Low,0.5,0
+E0165,Priya Iqbal,CPM Properties,Indian (Kerala),"Kochi, Kerala",HR,Strategic Advisor,PhD,Female,Agency,5,52,3,3,60,0,73,4.8,59.4,5.49,72.04,High,0.97,0
+E0166,Ravi Khan,CPM Properties,Egyptian,"Kochi, Kerala",Marketing,Supervisor,Diploma,Female,Company Website,3,48,5,20,69,0,65,4.4,91.1,13.32,93.51,High,0.33,0
+E0167,John Abraham,CPM Properties,Filipino,"Trivandrum, Kerala",HR,Sales Associate,Higher Secondary,Female,Company Website,1,30,1,17,66,1,85,3,43.4,1.27,98.02,Medium,0.25,1
+E0168,Ravi Perera,CPM Properties,Pakistani,Cairo,Finance,Supervisor,Diploma,Female,Agency,4,54,1,14,87,0,83,4.7,47.9,8.29,74.17,Medium,0.46,0
+E0169,Rahul Das,CPM Properties,Pakistani,Ras Al Khaimah,HR,Coordinator,Diploma,Male,Agency,4,30,2,7,91,1,90,4.5,82.4,12.85,69.66,Low,0.94,0
+E0170,Fatima Iqbal,CPM Properties,Pakistani,Abu Dhabi,Sales,Research Lead,PhD,Male,Agency,2,34,3,1,51,0,68,4.6,67.9,5.19,67.39,High,0.99,1
+E0171,Manoj Khan,CPM Properties,Pakistani,"Kochi, Kerala",Finance,Support Staff,Higher Secondary,Male,LinkedIn,4,39,5,4,40,0,94,3.1,94.6,2.03,74.72,High,0.25,0
+E0172,Priya Ali,CPM Properties,Filipino,"Kochi, Kerala",HR,Director,PhD,Male,LinkedIn,5,34,2,19,72,1,100,2.6,54,7.55,74.62,High,0.19,1
+E0173,Ahmed George,CPM Properties,Pakistani,"Trivandrum, Kerala",Sales,Director,PhD,Female,Company Website,1,48,2,16,64,0,55,4.1,40.6,0.3,97.22,High,0.93,1
+E0174,Fatima Singh,CPM Properties,Egyptian,"Kochi, Kerala",Operations,Coordinator,Diploma,Male,Agency,1,52,5,9,54,0,71,3.4,85.6,5.56,86.29,Low,0.09,0
+E0175,Sneha Perera,CPM Properties,Emirati,Ras Al Khaimah,IT,Executive,Bachelors,Male,Referral,3,58,2,19,97,1,78,4.8,76.5,10.53,92.34,High,0.89,1
+E0176,Rahul Fernandes,CPM Properties,Pakistani,Dubai,Operations,Manager,Bachelors,Male,Referral,6,24,2,13,72,1,95,3.3,91.9,10.1,77.42,Low,0.17,0
+E0177,Mary Ali,CPM Properties,Filipino,Abu Dhabi,HR,Strategic Advisor,PhD,Male,LinkedIn,1,51,2,7,95,0,76,2.9,71.5,1.32,89.54,High,0.1,1
+E0178,Sneha Thomas,CPM Properties,Filipino,Ras Al Khaimah,Marketing,Senior Manager,Masters,Female,Referral,5,25,2,13,74,1,73,3.3,87.8,9.13,81.87,High,0.63,0
+E0179,Ravi Thomas,CPM Properties,Indian (Kerala),Cairo,R&D,Technician,Diploma,Male,Company Website,6,29,4,3,99,0,82,4.5,66.5,5.8,91.1,Medium,0.21,0
+E0180,Omar Iqbal,CPM Properties,British,Manila,Sales,Consultant,Masters,Female,Agency,3,32,5,14,86,0,67,4.7,51.4,7.88,70.45,Low,0.12,1
+E0181,John El-Sayed,CPM Properties,Emirati,Cairo,IT,Specialist,Masters,Female,Company Website,3,30,3,15,93,0,90,5,57.8,4.89,71.69,Low,0.56,0
+E0182,Manoj Khan,CPM Properties,British,Ras Al Khaimah,Finance,Manager,Bachelors,Male,LinkedIn,1,56,4,20,42,1,90,3.8,77.9,3.16,81.02,High,0.14,0
+E0183,Ravi Nair,CPM Properties,Filipino,Sharjah,Operations,Strategic Advisor,PhD,Male,LinkedIn,3,57,1,2,62,0,93,3.7,43.4,8.2,60.63,High,0.88,0
+E0184,Fatima Varghese,CPM Properties,Emirati,Manila,R&D,Technician,Diploma,Male,Agency,3,47,5,19,100,0,55,4.7,75.7,1.73,60.13,Low,0.44,0
+E0185,Aisha George,CPM Properties,Filipino,Cairo,Operations,Analyst,Bachelors,Female,LinkedIn,1,52,4,13,69,0,90,4.5,88.4,13.74,90.47,High,0.59,1
+E0186,Mohammed Iqbal,CPM Properties,Egyptian,Sharjah,Sales,Specialist,Masters,Male,Company Website,2,40,1,13,58,1,98,2.6,68.1,5.65,61.6,High,0.11,0
+E0187,Ravi Abraham,CPM Properties,Emirati,Cairo,Marketing,Coordinator,Diploma,Male,LinkedIn,1,47,2,4,56,0,86,3.4,42.2,2.26,92.38,High,0.32,1
+E0188,Manoj Singh,CPM Properties,British,Manila,HR,Specialist,Masters,Female,Company Website,3,45,2,6,76,1,54,2.8,58.3,1.72,73.4,Low,0.59,0
+E0189,Sara Das,CPM Properties,Pakistani,Cairo,Operations,Executive,Bachelors,Female,Referral,2,38,5,2,52,1,71,3.9,84.7,2.56,94.21,Medium,0.28,1
+E0190,Aisha Hassan,CPM Properties,Emirati,"Kochi, Kerala",Finance,Technician,Diploma,Female,Referral,1,48,1,16,52,0,63,4.9,61.5,14.18,86.46,Low,0.1,0
+E0191,Mary Fernandes,CPM Properties,British,"Trivandrum, Kerala",IT,Supervisor,Diploma,Male,Agency,2,49,1,4,77,1,87,3.6,50.2,9.88,93.38,High,0.49,1
+E0192,Mohammed Hassan,CPM Properties,Emirati,"Trivandrum, Kerala",R&D,Support Staff,Higher Secondary,Male,Agency,1,42,4,15,95,0,62,2.8,51,13.08,94.86,Medium,0.35,1
+E0193,Ali Thomas,CPM Properties,Filipino,Ras Al Khaimah,R&D,Strategic Advisor,PhD,Female,Company Website,6,55,3,15,77,0,68,5,78.9,4.18,97.01,Medium,0.55,0
+E0194,Nivedita Khan,CPM Properties,Filipino,"Trivandrum, Kerala",HR,Coordinator,Diploma,Male,Referral,2,27,2,6,80,1,65,3.6,49.3,13.15,98,Medium,0.36,1
+E0195,Manoj El-Sayed,CPM Properties,Egyptian,Ras Al Khaimah,R&D,Senior Manager,Masters,Male,LinkedIn,5,51,1,12,83,1,83,2.8,53.2,3.61,69.33,High,0.16,0
+E0196,Nivedita George,CPM Properties,Egyptian,Manila,Finance,Strategic Advisor,PhD,Female,LinkedIn,2,57,3,13,92,0,87,4.2,85.8,8.26,90.2,High,0.3,0
+E0197,Ahmed Mathew,CPM Properties,Pakistani,"Kochi, Kerala",Marketing,Senior Manager,Masters,Male,Agency,6,47,1,20,96,1,80,3.8,66.3,12.66,82.14,Medium,0.4,0
+E0198,Mohammed Iqbal,CPM Properties,Egyptian,"Kochi, Kerala",Marketing,Director,PhD,Male,Referral,5,36,3,7,54,0,94,3.5,65.1,1.66,65.64,High,0.96,0
+E0199,Sara Mathew,CPM Properties,Filipino,Sharjah,HR,Coordinator,Diploma,Female,Agency,5,31,5,11,85,1,65,3.5,69.2,3.21,63.26,Low,0.8,0
+E0200,Mohammed Varghese,CPM Properties,Pakistani,Dubai,HR,Supervisor,Diploma,Male,Referral,6,35,5,5,52,0,100,2.9,64.9,6.36,65.7,Low,0.9,0
